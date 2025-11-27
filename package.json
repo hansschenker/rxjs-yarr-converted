@@ -1,0 +1,21 @@
+{
+  "name": "yarr-modern",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Yet Another RSS Reader - Modernized with RxJS 7, TypeScript, and Vite",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.7",
+    "vitest": "^1.0.4"
+  }
+}
